@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PERSONAL PORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="header">
+      <div class="container">
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Project</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+                
+            </ul>
+        </nav>
+        <div class="header_text">
+        <p>Personal Portfolio </p>
+        <h1>Hello, I'm <span>Marjia</span><br> From Savar</h1>
+      </div>
+    </div>
+
+    <!-- ***********about me********** -->
+    
+<div id="about">
+  <div class="container">
+    <div class="row">
+      <div class="about-col-1">
+        <img src="images/profile.png">
+      </div>
+      <div class="about-col-2">
+        <h1 class="sub-title">About Me</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam repellat non
+           eaque saepe, molestiae est commodi beatae omnis minima, neque doloribus 
+           deserunt totam reiciendis, unde possimus incidunt
+            similique cupiditate quo!</p>
+            <div class="tab-titles">
+              <p class="tab-links active-link">Skills</p>
+              <p class="tab-links">Experience</p>
+              <p class="tab-links">Education</p>
+            </div>
+            <div class="tab-contents active-tab">
+              <ul>
+                <li><span>UI?UX</span><br>Designing Web/App interfaces</li>
+                <li><span>App Development</span><br>Building Android/ios apps</li>
+                <li><span>Web Development</span><br>Web App Development</li>
+              </ul>
+            </div>
+            <div class="tab-contents">
+              <ul>
+                <li><span>UI?UX</span><br>Designing Web/App interfaces</li>
+                <li><span>App Development</span><br>Building Android/ios apps</li>
+                <li><span>Web Development</span><br>Web App Development</li>
+              </ul>
+            </div>
+            <div class="tab-contents">
+              <ul>
+                <li><span>UI?UX</span><br>Designing Web/App interfaces</li>
+                <li><span>App Development</span><br>Building Android/ios apps</li>
+                <li><span>Web Development</span><br>Web App Development</li>
+              </ul>
+            </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <!-- -----------------project--------------- -->
+<div id="projects">
+  <div class="container">
+    <h1 class="sub-title">My Projects</h1>
+    <div class="projects-list">
+      <div>
+          <h2>Web Design</h2>
+          <p>Lorem ipsum dolor, sit amet consectetur
+          adipisicing elit. Cum repudiandae esse, 
+          sunt rerum optio dolore amet excepturi
+          cumque minus corrupti id, aliquid, incidunt
+          dicta eum labore! Facilis, necessitatibus. Magnam, impedit.</p>
+         <a href="#">Learn more</a>
+      </div>
+      <div>
+        <h2>Student Attendance Management System</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Cum repudiandae esse, 
+        sunt rerum optio dolore amet excepturi
+        cumque minus corrupti id, aliquid, incidunt
+        dicta eum labore! Facilis, necessitatibus. Magnam, impedit.</p>
+       <a href="#">Learn more</a>
+    </div>
+    <div>
+      <h2>Automatic fire-fighting robot</h2>
+      <p>Lorem ipsum dolor, sit amet consectetur
+      adipisicing elit. Cum repudiandae esse, 
+      sunt rerum optio dolore amet excepturi
+      cumque minus corrupti id, aliquid, incidunt
+      dicta eum labore! Facilis, necessitatibus. Magnam, impedit.</p>
+     <a href="#">Learn more</a>
+  </div>
+
+
+
+    </div>
+  </div>
+</div>
+
+<!-- ------------------portfolio-------------------- -->
+ <div id="portfolio">
+  <div class="container">
+    <h1 class="sub-title">My Work</h1>
+    <div class="work-list">
+      <div class="work">
+        <img src="images/work-1.png" >
+        <div class="layer">
+          <h3>Social Media</h3>
+          <p>The app connects you to the talented people around the world.
+            Download it from play store.
+          </p>
+          <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+        </div>
+
+      </div>
+      <div class="work">
+        <img src="images/work-2.png" >
+        <div class="layer">
+          <h3>Online Shopping App</h3>
+          <p>The app connects you to the talented people around the world.
+            Download it from play store.
+          </p>
+          <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="images/work-3.png" >
+        <div class="layer">
+          <h3>Photo Editting App</h3>
+          <p>The app connects you to the talented people around the world.
+            Download it from play store.
+          </p>
+          <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </div>
+    <a href="#"class="btn">See more</a>
+  </div>
+ </div>
+
+<!-- ...............contact.................. -->
+
+<div id="contact">
+  <div class="container">
+    <div class="row">
+      <div class="contact-left">
+        <h1 class="sub-title">Contact Me</h1>
+        <p>marjiakhan08@gmail.com</p>
+        <p>01608792759</p>
+        <div class="social-icons">
+             <a href=""></a>
+
+        </div>
+      </div>
+      <div class="contact-right"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+     <script>
+      var tablinks=document.getElementsByClassName("tab-links");
+      var tabcontents=document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname){
+        for(tablink of tablinks){
+          tablink.classlist.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+          tabcontent.classlist.remove("active-tab");
+        }
+        event.currentTarget.classlist.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab")
+      }
+      
+    </script>
+</body>
+</html>
